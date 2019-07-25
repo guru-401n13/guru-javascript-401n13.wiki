@@ -1,0 +1,1 @@
+Functional Programming - Is a style of programming which uses/focuses on using a set of functions as a program.
