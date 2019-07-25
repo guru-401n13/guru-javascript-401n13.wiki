@@ -1,0 +1,1 @@
+Synchronous programming - In this style of programming we do one thing at a time. This means that we cannot move to forward with a program when one of the function is running, the program only moves forward once the functions completely running.
