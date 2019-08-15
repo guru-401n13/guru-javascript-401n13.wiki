@@ -1,0 +1,3 @@
+Node Event emitters - based on asynchronous event-driven architecture where emitters emit events that cause listener objects to be called.EventEmitter class exposes a function (eventEmitter.on()) that allows functions to be attached to events emitted by the object. When the EventEmitter object emits an event, all of the functions attached to that specific event are called synchronously (in order) and values returned by this are discarded/ignored.The listener can be invoked only once using eventEmitter.once() method.
+
+Event-Driven Programming in Node.js - logical pattern where you can choose to confine programming to avoid issues of complexity/collision. Example: events happen on web browsers - clicking triggers an event. These actions typically trigger functions.
