@@ -1,0 +1,3 @@
+An analogy for Stacks - It is like an ammunition magazine. The last bullet loaded into the magazine will be the first bullet out. This is how Stacks work, LIFO- last one in the first one out.
+
+An analogy for Queue - Queue can be defined as any queues we have at any food or business places. We are going to use the example of a drive-through. The first person in the drive-through will get his/her order first and then the next person behind the first person will get his order. This is how a queue works, FIFO - first one in is the first one out.
