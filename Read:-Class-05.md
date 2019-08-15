@@ -1,0 +1,3 @@
+SQL Database - Is a relational database, uses tables, has a predefined schema, is vertically scalable, uses SQL (Structured Query Language), is good for complex query extensive environments and SQL databases emphasizes on ACID properties ( Atomicity, Consistency, Isolation, and Durability)
+
+Non-SQL Database - Is a non-relational or distributed database, uses documents, a dynamic schema for unstructured data, horizontally scalable, uses UnQL (Un-structured query language) & it varies from database to database, not as powerful for complex query extensive environments and follows the Brewers CAP theorem ( Consistency, Availability and Partition tolerance )
