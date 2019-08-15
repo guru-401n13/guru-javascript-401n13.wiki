@@ -1,0 +1,1 @@
+Express Router - is an express application that is used for routing purposes. It uses route.use to define middleware, the routes appear in the order they are defined. Middleware functions have access to the request object, the response object and any other middleware function in the application’s request-response cycle. 
